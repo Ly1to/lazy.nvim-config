@@ -1,6 +1,7 @@
 {
   "blink.cmp": { "branch": "main", "commit": "548789e0c5c799405d78fca3c89b2f855c1e5d10" },
   "blink.lib": { "branch": "main", "commit": "e53ebc7dbb1794c97788c85c7c6100c0403ff586" },
+  "flash.nvim": { "branch": "main", "commit": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a" },
   "friendly-snippets": { "branch": "main", "commit": "7a1c9f7897a4eb078b157a04c7af81e5869215b1" },
   "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
