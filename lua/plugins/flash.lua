@@ -3,7 +3,12 @@ return {
   event = "VeryLazy",
 
   ---@type Flash.Config
-  opts = {},
+  opts = {
+    label = {
+      uppercase = false,
+      min_pattern_length = 2,
+    },
+  },
 
   keys = {
     { "s", mode = { "n", "x", "o" }, function() require("flash").jump() end, desc = "Flash" },
