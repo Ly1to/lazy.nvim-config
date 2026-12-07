@@ -23,6 +23,33 @@ return {
     vim.lsp.config["lua_ls"] = {
       cmd = {"lua-language-server"},
       filetypes = {"lua"},
+
+      settings = {
+        Lua = {
+          runtime = {version = 'LuaJIT'},
+          diagnostics = {globals = {"love"}},
+          workspace = {
+            checkThirdParty = false,
+            library = {"${3rd}/love2d/library"}
+          },
+        },
+      }
+
+      -- settings = {
+      --   Lua = {
+      --     runtime = {version = 'LuaJIT'},
+      --     diagnostics = {globals = {"vim"}},
+      --     workspace = {
+      --       library = {
+      --         vim.fn.stdpath("config"),
+      --         vim.fn.stdpath("data") .. "/lazy",
+      --         vim.api.nvim_get_runtime_file("", true),
+      --       },
+      --       checkThirdParty = false,
+      --     },
+      --     telemetry = {enabled = false},
+      --   },
+      -- },
     }
     vim.lsp.enable("lua_ls")
 
