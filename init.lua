@@ -41,12 +41,38 @@ require("configs.keymaps")
 require("lazy").setup({
   spec = {
     {
+
       "shaunsingh/nord.nvim",
       lazy = false,
       priority = 1000,
       config = function()
         vim.cmd.colorscheme("nord")
       end,
+
+      -- "rebelot/kanagawa.nvim",
+      -- lazy = false,
+      -- priority = 1000,
+      --
+      -- opts = {},
+      --
+      -- config = function()
+      --   vim.cmd.colorscheme("kanagawa")
+      -- end,
+
+      -- "folke/tokyonight.nvim",
+      --
+      -- opts = {
+      --   transparent = true,
+      --   styles = {
+      --     sidebars = "transparent",
+      --     floats = "transparent",
+      --   },
+      -- },
+      --
+      -- config = function()
+      --   vim.cmd.colorscheme("tokyonight")
+      -- end,
+
     },
 
     {

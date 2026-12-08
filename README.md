@@ -1,6 +1,7 @@
 # NVIM Config
 
 Personal part of dotfiles by LycOor, Almost based on lazy.nvim package manager.
+The commit log will not focus on specific opts in plugins.
 
 ---
 
