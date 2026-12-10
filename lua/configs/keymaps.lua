@@ -16,3 +16,11 @@ map("n", "<Esc>", "<cmd>noh<CR>", { desc = "clear search highlight" })
 map("n", "<leader>d", vim.diagnostic.open_float, {desc = "show line diagnostics"})
 map("n", "[d", vim.diagnostic.goto_prev, {desc = "previous diagnostic"})
 map("n", "d]", vim.diagnostic.goto_next, {desc = "next diagnostic"})
+
+-- open and command-line window
+map({"n", "v"}, "<leader>;", "q:", {desc = "enter command-line window"})
+vim.api.nvim_create_autocmd("CmdwinEnter", {
+  callback = function ()
+    map("n", "<Esc>", "<cmd>quit<CR>", {buffer = true, silent = true, desc = "close command-line window"})
+  end
+})

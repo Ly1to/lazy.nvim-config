@@ -27,7 +27,7 @@ return {
       { "<leader><space>", function() Snacks.picker.smart() end, desc = "Smart Find Files" },
       { "<leader>,", function() Snacks.picker.buffers({focus = "list"}) end, desc = "Buffers" },
       { "<leader>/", function() Snacks.picker.grep() end, desc = "Grep" },
-      { "<leader>;", function() Snacks.picker.command_history({focus = "list"}) end, desc = "Command History" },
+      -- { "<leader>;", function() Snacks.picker.command_history({focus = "list"}) end, desc = "Command History" },
       { "<leader>n", function() Snacks.picker.notifications() end, desc = "Notification History" },
       -- { "<leader>e", function() Snacks.explorer() end, desc = "File Explorer" },
       -- { "<c-cr>", function() Snacks.terminal() end, desc = "Toggle Terminal", mode = { "n", "t" } },
@@ -45,6 +45,11 @@ return {
       },
       messages = { enabled = false }, -- let snacks.notifier handle messages
       notify = { enabled = false },
+      lsp = {
+        progress = {
+          enabled = false,
+        },
+      },
     },
   },
 }

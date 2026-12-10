@@ -53,5 +53,8 @@ return {
     }
     vim.lsp.enable("lua_ls")
 
+    vim.lsp.config["basedpyright"] = {}
+    vim.lsp.enable("basedpyright")
+
   end,
 }
