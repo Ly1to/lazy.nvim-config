@@ -27,6 +27,7 @@ vim.g.snacks_animate = false
 
 -- simple options
 local opt = vim.opt
+opt.clipboard = "unnamedplus"
 
 opt.number = true
 opt.relativenumber = true
