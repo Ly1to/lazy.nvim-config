@@ -17,12 +17,6 @@ vim.opt.rtp:prepend(lazypath)
 
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
-vim.g.nord_contrast = true
-vim.g.nord_borders = false
-vim.g.nord_disable_background = true
-vim.g.nord_italic = true
-vim.g.nord_uniform_diff_background = true
-vim.g.nord_bold = false
 vim.g.snacks_animate = false
 
 -- simple options
@@ -54,6 +48,15 @@ require("lazy").setup({
       "shaunsingh/nord.nvim",
       lazy = false,
       priority = 1000,
+      init = function ()
+        vim.g.nord_contrast = true
+        vim.g.nord_borders = false
+        vim.g.nord_disable_background = true
+        vim.g.nord_italic = true
+        vim.g.nord_uniform_diff_background = true
+        vim.g.nord_bold = false
+      end,
+
       config = function()
         vim.cmd.colorscheme("nord")
       end,
@@ -65,7 +68,6 @@ require("lazy").setup({
     },
 
     { import = "plugins" },
-    -- { import = "configs" },
 
   },
 

@@ -40,7 +40,7 @@ return {
     dependencies = { "MunifTanjim/nui.nvim" },
     opts = {
       cmdline = {
-        enabled = true,
+        enabled = false,
         view = "cmdline_popup", -- floating popup instead of bottom bar
       },
       messages = { enabled = false }, -- let snacks.notifier handle messages
