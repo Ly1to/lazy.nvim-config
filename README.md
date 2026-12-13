@@ -1,6 +1,6 @@
-# NVIM Config
+# Neovim Config
 
-Personal part of dotfiles by LycOor, Almost based on lazy.nvim package manager.
+Personal part of dotfiles by LycOor, Based on lazy.nvim package manager.
 The commit log will not focus on specific opts in plugins.
 
 ---
@@ -15,7 +15,11 @@ The commit log will not focus on specific opts in plugins.
 
 Continous updates are still needed.
 
+## Notice
+
+- this config removes the track of lazy-lock.json
+
 ## Depandencies
 
-- COMPUTER with ANY OS
-- BRAIN and HANDS
+- computer with any os
+- (here to add...)
