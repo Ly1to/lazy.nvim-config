@@ -14,9 +14,9 @@ return {
   ---@type blink.cmp.Config
   opts = {
     keymap = { preset = 'default' },
-
+    signature = {enabled = false},
     completion = {
-
+      -- begin
       menu = {
         auto_show = true,
         scrollbar = false,
@@ -31,11 +31,11 @@ return {
           },
           columns = { { 'label', 'label_description', gap = 1 }, { 'kind' } },
         },
-
       },
 
-     documentation = { auto_show = false },
-     ghost_text = { enabled = true },
+      documentation = { auto_show = false },
+      ghost_text = { enabled = true },
+      -- end
     },
 
     sources = { default = { 'lsp', 'path', 'snippets', 'buffer' } },
