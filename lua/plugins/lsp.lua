@@ -1,27 +1,27 @@
 return {
-  "neovim/nvim-lspconfig",
+  'neovim/nvim-lspconfig',
 
   config = function()
-    vim.lsp.config["clangd"] = {
+    vim.lsp.config['clangd'] = {
       mason = false,
-      cmd = { "clangd", "--background-index", "--clang-tidy" },
+      cmd = { 'clangd', '--background-index', '--clang-tidy' },
     }
-    vim.lsp.enable("clangd")
+    vim.lsp.enable('clangd')
 
-    vim.lsp.config["lua_ls"] = {
-      cmd = {"lua-language-server"},
-      filetypes = {"lua"},
+    vim.lsp.config['lua_ls'] = {
+      cmd = { 'lua-language-server' },
+      filetypes = { 'lua' },
 
       settings = {
         Lua = {
-          runtime = {version = 'LuaJIT'},
-          diagnostics = {globals = {"love"}},
+          runtime = { version = 'LuaJIT' },
+          diagnostics = { globals = { 'love' } },
           workspace = {
             checkThirdParty = false,
-            library = {"${3rd}/love2d/library"}
+            library = { '${3rd}/love2d/library' },
           },
         },
-      }
+      },
 
       -- settings = {
       --   Lua = {
@@ -39,12 +39,12 @@ return {
       --   },
       -- },
     }
-    vim.lsp.enable("lua_ls")
+    vim.lsp.enable('lua_ls')
 
-    vim.lsp.config["basedpyright"] = {}
-    vim.lsp.enable("basedpyright")
+    vim.lsp.config['basedpyright'] = {}
+    vim.lsp.enable('basedpyright')
 
-    vim.lsp.config["ts_ls"] = {}
-    vim.lsp.enable("ts_ls")
+    vim.lsp.config['ts_ls'] = {}
+    vim.lsp.enable('ts_ls')
   end,
 }

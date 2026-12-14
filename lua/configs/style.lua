@@ -1,12 +1,12 @@
 local opt = vim.opt
 
 vim.api.nvim_create_autocmd('TextYankPost', {
-  callback = function ()
+  callback = function()
     vim.highlight.on_yank({
-      higroup = "IncSearch",
+      higroup = 'IncSearch',
       timeout = 300,
     })
-  end
+  end,
 })
 
 opt.scrolloff = 3
@@ -15,7 +15,7 @@ opt.sidescrolloff = 3
 opt.number = true
 opt.relativenumber = true
 
-opt.clipboard = "unnamedplus"
+opt.clipboard = 'unnamedplus'
 
 opt.expandtab = true
 
@@ -37,7 +37,7 @@ opt.autoread = true
 vim.bo.autoread = true
 
 opt.cursorline = true
-opt.cursorlineopt = "number"
+opt.cursorlineopt = 'number'
 opt.termguicolors = true
 
 vim.g.snacks_animate = false

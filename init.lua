@@ -37,9 +37,7 @@ require('lazy').setup({
     { import = 'plugins' },
   },
 
-  rocks = {
-    enabled = false,
-  },
+  rocks = { enabled = false },
   install = {},
   checker = { enabled = true },
 })
