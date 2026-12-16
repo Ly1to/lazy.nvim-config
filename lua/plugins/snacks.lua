@@ -29,21 +29,18 @@ return {
         function()
           Snacks.picker.smart()
         end,
-        desc = 'Smart Find Files',
       },
       {
         '<leader>,',
         function()
           Snacks.picker.buffers({ focus = 'list' })
         end,
-        desc = 'Buffers',
       },
       {
         '<leader>/',
         function()
           Snacks.picker.grep()
         end,
-        desc = 'Grep',
       },
       -- { "<leader>;", function() Snacks.picker.command_history({focus = "list"}) end, desc = "Command History" },
       {
@@ -51,9 +48,14 @@ return {
         function()
           Snacks.picker.notifications()
         end,
-        desc = 'Notification History',
       },
-      -- { "<leader>e", function() Snacks.explorer() end, desc = "File Explorer" },
+      -- {
+      --   '<leader>e',
+      --   function()
+      --     Snacks.terminal()
+      --   end,
+      --   mode = 'n',
+      -- },
       -- { "<c-cr>", function() Snacks.terminal() end, desc = "Toggle Terminal", mode = { "n", "t" } },
     },
   },

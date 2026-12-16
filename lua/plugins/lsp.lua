@@ -11,7 +11,6 @@ return {
     vim.lsp.config['lua_ls'] = {
       cmd = { 'lua-language-server' },
       filetypes = { 'lua' },
-
       settings = {
         Lua = {
           runtime = { version = 'LuaJIT' },
@@ -46,5 +45,8 @@ return {
 
     vim.lsp.config['ts_ls'] = {}
     vim.lsp.enable('ts_ls')
+
+    vim.lsp.config['jdtls'] = {}
+    vim.lsp.enable('jdtls')
   end,
 }
