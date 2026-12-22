@@ -3,25 +3,22 @@ vim.g.maplocalleader = '\\'
 
 local map = vim.keymap.set
 
--- press vv to v-block
-map('v', 'v', function()
+local vblock = function()
   local m = vim.fn.mode()
   if m == '\22' or m == '\19' then
     return
   end
   local targetKey = vim.api.nvim_replace_termcodes('<C-v>', true, false, true)
   vim.api.nvim_feedkeys(targetKey, 'n', false)
-end)
+end
+map('v', 'v', vblock)
 
--- noh the pattern highlight
 map('n', '<Esc>', '<cmd>noh<CR>')
 
--- lsp diagnostic keymap
 map('n', '<leader>d', vim.diagnostic.open_float)
 map('n', '[d', vim.diagnostic.goto_prev)
 map('n', 'd]', vim.diagnostic.goto_next)
 
--- command-line window
 map({ 'n', 'v' }, '<leader>;', 'q:')
 vim.api.nvim_create_autocmd('CmdwinEnter', {
   callback = function()
@@ -29,4 +26,4 @@ vim.api.nvim_create_autocmd('CmdwinEnter', {
   end,
 })
 
-map('n', '<leader>q', '<cmd>q<cr>')
+map('n', '<leader>q', '<cmd>qa<cr>')

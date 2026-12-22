@@ -11,16 +11,17 @@ return {
     vim.lsp.config['lua_ls'] = {
       cmd = { 'lua-language-server' },
       filetypes = { 'lua' },
-      settings = {
-        Lua = {
-          runtime = { version = 'LuaJIT' },
-          diagnostics = { globals = { 'love' } },
-          workspace = {
-            checkThirdParty = false,
-            library = { '${3rd}/love2d/library' },
-          },
-        },
-      },
+
+      -- settings = {
+      --   Lua = {
+      --     runtime = { version = 'LuaJIT' },
+      --     diagnostics = { globals = { 'love' } },
+      --     workspace = {
+      --       checkThirdParty = false,
+      --       library = { '${3rd}/love2d/library' },
+      --     },
+      --   },
+      -- },
 
       -- settings = {
       --   Lua = {
@@ -48,5 +49,7 @@ return {
 
     vim.lsp.config['jdtls'] = {}
     vim.lsp.enable('jdtls')
+
+    vim.lsp.enable('superhtml')
   end,
 }
