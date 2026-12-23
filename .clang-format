@@ -1,3 +1,0 @@
-BasedOnStyle: LLVM
-PointerAlignment: Left
-DerivePointerAlignment: false
