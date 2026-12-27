@@ -40,4 +40,7 @@ opt.cursorline = true
 opt.cursorlineopt = 'number'
 opt.termguicolors = true
 
+-- 光标形状：普通/可视模式方块，插入/替换模式下划线（hor）
+opt.guicursor = 'n-v-c-sm:block,i-ci-ve:hor25,r-cr-o:hor25,t:block-blinkon500-blinkoff500-TermCursor'
+
 vim.g.snacks_animate = false
