@@ -3,7 +3,13 @@ return {
 
   config = function()
     vim.lsp.config['clangd'] = {
-      cmd = { 'clangd', '--background-index', '--clang-tidy' },
+      cmd = {
+        'clangd',
+        '--background-index',
+        '--clang-tidy',
+        '--enable-config',
+        '--query-driver=/usr/bin/clang++,/usr/bin/g++',
+      },
     }
     vim.lsp.enable('clangd')
 
