@@ -1,0 +1,30 @@
+# Neovim 运行依赖
+neovim                  # >= 0.12
+
+# Rust 工具链：blink.cmp 的 Rust fuzzy matcher 构建
+rust
+# 如需使用 rustup 管理工具链，可改为 rustup（与 rust 冲突，安装后需 rustup default stable）：
+# rustup
+
+# 系统剪贴板（clipboard=unnamedplus）
+wl-clipboard            # 当前 Wayland 环境
+# X11 环境可改用以下之一（取消注释并注释掉 wl-clipboard）：
+# xclip
+# xsel
+
+# 可选 LSP / 格式化工具（按需取消注释）
+# 部分工具也可通过 Mason 手动安装，不必全部走 pacman
+# clang                 # 提供 clangd、clang-format
+# lua-language-server
+# typescript-language-server  # ts_ls
+# jdtls                 # 当前来自 archlinuxcn 仓库
+# stylua
+
+# 可选 C/C++ 项目工具（按需取消注释，详见 docs/lsp.md）
+# bear                  # Makefile 生成 compile_commands.json（推荐）
+# cmake                 # CMake 项目
+# ninja                 # Ninja 构建
+# meson                 # Meson 项目
+# basedpyright          # 当前不在 pacman 仓库，可用 AUR / pip / Mason
+# superhtml             # 当前不在 pacman 仓库，可用 AUR / Mason
+# compiledb             # bear 不可用时的备选，需 pip / AUR
