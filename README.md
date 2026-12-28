@@ -14,8 +14,9 @@
 
 ## 依赖
 
-- Neovim >= 0.11（使用 `vim.lsp.config` / `vim.lsp.enable`）
+- Neovim >= 0.12（使用 `vim.lsp.config` / `vim.lsp.enable`，以及 blink.cmp 的版本要求）
 - git（lazy.nvim 首次启动时自动克隆自身）
+- Rust 工具链（`rustc` / `cargo`，推荐通过 `rustup` 安装；用于构建 blink.cmp 的 Rust fuzzy matcher）
 - 系统剪贴板工具（`clipboard = 'unnamedplus'`）
   - Wayland：`wl-clipboard`
   - X11：`xclip` 或 `xsel`
@@ -30,5 +31,8 @@
 ## 说明
 
 - 首次启动会自动安装 lazy.nvim 及插件。
+- 若 blink.cmp 构建失败（例如 Rust 工具链未就绪或构建中断），可手动重建：
+  - 在 Neovim 中执行 `:Lazy build blink.cmp`，或在 `:Lazy` 界面中按 `gb`
+  - 或执行 `:lua require('blink.cmp').build():pwait(60000)`
 - 插件版本由 `lazy-lock.json` 锁定；需要更新插件时执行 `:Lazy update` 并提交 `lazy-lock.json` 的变化。
 - LSP 服务器和格式化工具不通过本仓库自动安装；目前采用 Mason 与系统两种方式混合安装，部分由 Mason 手动安装，部分需提前在系统中准备好。

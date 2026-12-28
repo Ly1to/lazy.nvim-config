@@ -14,5 +14,19 @@ return {
         enabled = false,
       },
     },
+    views = {
+      hover = {
+        border = {
+          style = 'rounded',
+          padding = { 0, 2 },
+        },
+        win_options = {
+          winhighlight = {
+            Normal = 'BlinkCmpMenu',
+            FloatBorder = 'BlinkCmpMenuBorder',
+          },
+        },
+      },
+    },
   },
 }
