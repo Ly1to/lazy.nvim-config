@@ -17,6 +17,7 @@ return {
       function()
         require('flash').jump()
       end,
+      desc = 'Flash jump',
     },
     {
       'S',
@@ -24,6 +25,7 @@ return {
       function()
         require('flash').treesitter()
       end,
+      desc = 'Flash treesitter',
     },
     {
       'r',
@@ -31,6 +33,7 @@ return {
       function()
         require('flash').remote()
       end,
+      desc = 'Flash remote',
     },
     {
       'R',
@@ -38,6 +41,7 @@ return {
       function()
         require('flash').treesitter_search()
       end,
+      desc = 'Flash treesitter search',
     },
     {
       '<c-s>',
@@ -45,6 +49,7 @@ return {
       function()
         require('flash').toggle()
       end,
+      desc = 'Toggle flash search',
     },
   },
 }

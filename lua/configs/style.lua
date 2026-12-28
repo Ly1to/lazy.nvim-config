@@ -35,12 +35,18 @@ opt.splitbelow = true
 opt.swapfile = false
 opt.autoread = true
 vim.bo.autoread = true
+vim.api.nvim_create_autocmd({ 'BufReadPost', 'BufNewFile', 'BufEnter' }, {
+  callback = function(args)
+    vim.bo[args.buf].autoread = true
+  end,
+})
 
 opt.cursorline = true
 opt.cursorlineopt = 'number'
 opt.termguicolors = true
 
 -- 光标形状：普通/可视模式方块，插入/替换模式下划线（hor）
-opt.guicursor = 'n-v-c-sm:block,i-ci-ve:hor25,r-cr-o:hor25,t:block-blinkon500-blinkoff500-TermCursor'
+opt.guicursor =
+  'n-v-c-sm:block,i-ci-ve:hor25,r-cr-o:hor25,t:block-blinkon500-blinkoff500-TermCursor'
 
 vim.g.snacks_animate = false

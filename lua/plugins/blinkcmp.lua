@@ -14,19 +14,21 @@ return {
   ---@type blink.cmp.Config
   opts = {
     keymap = { preset = 'default' },
-    signature = {enabled = false},
+    signature = { enabled = false },
     completion = {
       -- begin
       menu = {
         auto_show = true,
         scrollbar = false,
-        border = "rounded",
+        border = 'rounded',
 
         draw = {
-          padding = {0,1},
+          padding = { 0, 1 },
           components = {
             kind_icon = {
-              text = function(ctx) return ' ' .. ctx.kind_icon .. ctx.icon_gap .. ' ' end
+              text = function(ctx)
+                return ' ' .. ctx.kind_icon .. ctx.icon_gap .. ' '
+              end,
             },
           },
           columns = { { 'label', 'label_description', gap = 1 }, { 'kind' } },
@@ -39,6 +41,6 @@ return {
     },
 
     sources = { default = { 'lsp', 'path', 'snippets', 'buffer' } },
-    fuzzy = { implementation = "rust" },
+    fuzzy = { implementation = 'rust' },
   },
 }

@@ -29,18 +29,21 @@ return {
         function()
           Snacks.picker.smart()
         end,
+        desc = 'Smart find files',
       },
       {
         '<leader>,',
         function()
           Snacks.picker.buffers({ focus = 'list' })
         end,
+        desc = 'Buffers',
       },
       {
         '<leader>/',
         function()
           Snacks.picker.grep()
         end,
+        desc = 'Grep',
       },
       -- { "<leader>;", function() Snacks.picker.command_history({focus = "list"}) end, desc = "Command History" },
       {
@@ -48,6 +51,7 @@ return {
         function()
           Snacks.picker.notifications()
         end,
+        desc = 'Notifications',
       },
       -- {
       --   '<leader>e',
@@ -57,25 +61,6 @@ return {
       --   mode = 'n',
       -- },
       -- { "<c-cr>", function() Snacks.terminal() end, desc = "Toggle Terminal", mode = { "n", "t" } },
-    },
-  },
-
-  {
-    'folke/noice.nvim',
-    event = 'VeryLazy',
-    dependencies = { 'MunifTanjim/nui.nvim' },
-    opts = {
-      cmdline = {
-        enabled = false,
-        view = 'cmdline_popup', -- floating popup instead of bottom bar
-      },
-      messages = { enabled = false }, -- let snacks.notifier handle messages
-      notify = { enabled = false },
-      lsp = {
-        progress = {
-          enabled = false,
-        },
-      },
     },
   },
 }

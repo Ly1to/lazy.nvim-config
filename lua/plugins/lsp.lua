@@ -3,7 +3,6 @@ return {
 
   config = function()
     vim.lsp.config['clangd'] = {
-      mason = false,
       cmd = { 'clangd', '--background-index', '--clang-tidy' },
     }
     vim.lsp.enable('clangd')
