@@ -58,7 +58,11 @@ return {
       {
         '<leader><space>',
         function()
-          Snacks.picker.files()
+          Snacks.picker.files({
+            on_show = function()
+              vim.cmd.stopinsert()
+            end,
+          })
         end,
         desc = 'Find files',
       },
@@ -72,7 +76,15 @@ return {
       {
         '<leader>/',
         function()
-          Snacks.picker.grep()
+          Snacks.picker.grep({
+            win = {
+              input = {
+                keys = {
+                  ['<Esc>'] = { 'close', mode = { 'n', 'i' } },
+                },
+              },
+            },
+          })
         end,
         desc = 'Grep',
       },
@@ -80,7 +92,11 @@ return {
       {
         '<leader>n',
         function()
-          Snacks.picker.notifications()
+          Snacks.picker.notifications({
+            on_show = function()
+              vim.cmd.stopinsert()
+            end,
+          })
         end,
         desc = 'Notifications',
       },
