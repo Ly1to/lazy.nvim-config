@@ -12,7 +12,12 @@ return {
       bigfile = { enabled = true },
       dashboard = { enabled = true },
       input = { enabled = true },
-      picker = { enabled = true },
+      picker = {
+        enabled = true,
+        layout = {
+          layout = { backdrop = false },
+        },
+      },
       notifier = { enabled = true },
       quickfile = { enabled = true },
       scope = { enabled = true },
@@ -20,6 +25,34 @@ return {
       statuscolumn = { enabled = true },
       words = { enabled = true },
     },
+
+    config = function(_, opts)
+      require('snacks').setup(opts)
+
+      -- Match blink.cmp: transparent background + rounded border
+      local function picker_highlights()
+        vim.api.nvim_set_hl(0, 'SnacksPicker', { link = 'BlinkCmpMenu' })
+        vim.api.nvim_set_hl(0, 'SnacksPickerBorder', {
+          link = 'BlinkCmpMenuBorder',
+        })
+        vim.api.nvim_set_hl(0, 'SnacksPickerTitle', {
+          link = 'BlinkCmpMenuBorder',
+        })
+        vim.api.nvim_set_hl(0, 'SnacksPickerFooter', {
+          link = 'BlinkCmpMenuBorder',
+        })
+        vim.api.nvim_set_hl(0, 'SnacksPickerListCursorLine', {
+          link = 'BlinkCmpMenuSelection',
+        })
+      end
+      picker_highlights()
+      vim.api.nvim_create_autocmd('ColorScheme', {
+        group = vim.api.nvim_create_augroup('DotfSnacksPickerHl', {
+          clear = true,
+        }),
+        callback = picker_highlights,
+      })
+    end,
 
     keys = {
       {
