@@ -3,16 +3,14 @@ return {
     'folke/snacks.nvim',
     priority = 1000,
     lazy = false,
-    -- dependencies = {
-    --   { "echasnovski/mini.icons", version = false },
-    -- },
+    dependencies = {
+      { 'nvim-mini/mini.icons', version = false, opts = {} },
+    },
 
     ---@type snacks.Config
     opts = {
       bigfile = { enabled = true },
       dashboard = { enabled = true },
-      explorer = { enabled = true },
-      indent = { enabled = false },
       input = { enabled = true },
       picker = { enabled = true },
       notifier = { enabled = true },
@@ -27,9 +25,9 @@ return {
       {
         '<leader><space>',
         function()
-          Snacks.picker.smart()
+          Snacks.picker.files()
         end,
-        desc = 'Smart find files',
+        desc = 'Find files',
       },
       {
         '<leader>,',
