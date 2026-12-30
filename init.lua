@@ -40,7 +40,8 @@ require('lazy').setup({
 
   rocks = { enabled = false },
   install = {},
-  checker = { enabled = true },
+  checker = { enabled = true, notify = false },
+  change_detection = { enabled = true, notify = false },
 })
 
 vim.cmd.colorscheme('nord')
