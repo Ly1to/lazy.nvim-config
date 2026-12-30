@@ -13,6 +13,9 @@ return {
       progress = {
         enabled = false,
       },
+      signature = {
+        auto_open = { enabled = false }, -- don't auto-show signature help (and its documentation)
+      },
     },
     views = {
       hover = {
