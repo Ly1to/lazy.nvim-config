@@ -105,11 +105,7 @@ return {
       {
         '<leader>n',
         function()
-          Snacks.picker.notifications({
-            on_show = function()
-              vim.cmd.stopinsert()
-            end,
-          })
+          Snacks.picker.notifications({ focus = 'list' })
         end,
         desc = 'Notifications',
       },
