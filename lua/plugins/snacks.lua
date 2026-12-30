@@ -71,11 +71,7 @@ return {
       {
         '<leader><space>',
         function()
-          Snacks.picker.files({
-            on_show = function()
-              vim.cmd.stopinsert()
-            end,
-          })
+          Snacks.picker.files({ focus = 'list' })
         end,
         desc = 'Find files',
       },
