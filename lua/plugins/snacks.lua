@@ -17,6 +17,19 @@ return {
         layout = {
           layout = { backdrop = false },
         },
+        win = {
+          input = {
+            keys = {
+              ['o'] = { 'confirm', mode = 'n' },
+              ['<Esc>'] = { 'focus_list', mode = 'i' },
+            },
+          },
+          list = {
+            keys = {
+              ['o'] = { 'confirm', mode = 'n' },
+            },
+          },
+        },
       },
       notifier = { enabled = true },
       quickfile = { enabled = true },
