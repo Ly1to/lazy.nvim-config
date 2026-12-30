@@ -17,6 +17,10 @@
 
 - [C/C++ 项目配置](docs/lsp.md)：`compile_commands.json`、`.clangd` 与头文件定位说明
 
+## 插件细节
+
+- [mini.surround 用法](docs/minisurround.md)：为选区添加/删除/替换引号与括号
+
 ## 依赖
 
 - Neovim >= 0.12（使用 `vim.lsp.config` / `vim.lsp.enable`，以及 blink.cmp 的版本要求）
